@@ -1,3 +1,4 @@
+<!-- dir="rtl" lang="fa" | direction: right-to-left | language: Persian -->
 # AgriMind AI — پروپوزال سرمایه‌گذاری
 ## خطاب به جناب آقای دکتر مسعودیان
 

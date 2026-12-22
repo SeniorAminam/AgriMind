@@ -1,3 +1,4 @@
+<!-- dir="rtl" lang="fa" | direction: right-to-left | language: Persian -->
 # AgriMind AI — مدل مالی پنج‌ساله (نسخه ۳٫۰ — مبنای ریال)
 **فایل همراه:** `AgriMind_AI_Financial_Model.xlsx` (۶ شیت، فرمول‌محور، قابل تغییر)
 **تولیدکننده و مرجع محاسبه:** `_research/financial_model.py` → `python _research/financial_model.py`
