@@ -35,6 +35,8 @@
 
 هستهٔ فنی ساخته شده و محصول کشاورزی ساخته نشده است. هیچ پایلوت کشاورزی اجرا نکرده‌ایم. هیچ عددی در این اسناد نتیجهٔ آزمایش ما در مزرعه نیست.
 
+اعداد سابقهٔ فنی (مدل محلی، سرعت پاسخ، آزمون خودکار) ادعای داخلی تیم است و گزارش بازتولیدپذیر بیرونی ندارد. ترتیب پایلوت و شرایط سرمایه‌گذاری، پیشنهاد و نقطهٔ آغاز مذاکره است، نه توافق نهایی.
+
 هر عدد یکی از سه برچسب را دارد: آمار رسمی یا منبع معتبر، برآورد تحلیلی، یا فرض مدل مالی. در سناریوی میانه، ارزش فعلی خالص پروژه در افق پنج‌ساله منفی است و این را پنهان نمی‌کنیم.
 
 ## اسناد
@@ -47,7 +49,11 @@
 | [AgriMind_Roadmap.md](AgriMind_Roadmap.md) | شش فاز، تیم هر فاز، معیار خروج |
 | [AgriMind_Pilot_Strategy.md](AgriMind_Pilot_Strategy.md) | چهار سناریوی پایلوت و روش گروه شاهد |
 | [AgriMind_Financial_Appendix.md](AgriMind_Financial_Appendix.md) | فرض‌ها، سه سناریو، حساسیت، محدودیت‌ها |
-| [AgriMind_Investor_Pitch.md](AgriMind_Investor_Pitch.md) | پانزده اسلاید با پیام و یادداشت سخنران |
+| [AgriMind_Investor_Pitch.md](AgriMind_Investor_Pitch.md) | شانزده اسلاید با پیام و یادداشت سخنران |
+| [AgriMind_Five_Month_Execution_Plan.md](AgriMind_Five_Month_Execution_Plan.md) | برنامهٔ ماه‌به‌ماه پنج ماه با خروجی و معیار |
+| [AgriMind_Evidence_Matrix.md](AgriMind_Evidence_Matrix.md) | وضعیت اعتبار هر ادعا و اقدام لازم |
+| [AgriMind_Due_Diligence.md](AgriMind_Due_Diligence.md) | چک‌لیست بررسی سرمایه‌گذاری |
+| [AgriMind_Decision_Log.md](AgriMind_Decision_Log.md) | تصمیم‌ها، فرض‌ها و موارد نیازمند تأیید |
 
 ## مشخصات
 
